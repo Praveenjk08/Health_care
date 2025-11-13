@@ -6,5 +6,7 @@ public class Patient {
 	{
 		System.out.println("suffering from late night sleep");
 	}
-
+public static void main(String[] args) {
+	
+}
 }
